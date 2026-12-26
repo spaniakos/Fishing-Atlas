@@ -1,38 +1,38 @@
 {
-  "currentSnapshot": "b70c4a280ba90e74eec66e3bbd4958aa1a4c1f7f0c9ce9fa96b0ae4897915ecd",
-  "dataAsOf": "2026-11-13T14:10:21.029Z",
+  "currentSnapshot": "318c4b05dfac2cd4c6cc43af258ae2dd7c7519b2e37ce7648ed6135425ad94a1",
+  "dataAsOf": "2026-12-26T09:31:00.335Z",
   "note": "missingFromSnapshot is NOT proof that a game entity was removed",
-  "previousSnapshot": "not-imported",
+  "previousSnapshot": "b70c4a280ba90e74eec66e3bbd4958aa1a4c1f7f0c9ce9fa96b0ae4897915ecd",
   "sections": {
     "drops": {
-      "added": 1115,
+      "added": 3509,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 1115
     },
     "fishing": {
-      "added": 27,
+      "added": 57,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 27
     },
     "itemNames": {
-      "added": 96,
+      "added": 694,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 96
     },
     "npcs": {
-      "added": 2747,
+      "added": 6798,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 2747
     },
     "poolItems": {
-      "added": 27,
+      "added": 57,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 27
     },
     "recipes": {
-      "added": 1380,
+      "added": 1640,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 1380
     },
     "schools": {
       "added": 0,
@@ -40,14 +40,14 @@
       "missingFromSnapshot": 0
     },
     "trainers": {
-      "added": 190,
+      "added": 373,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 190
     },
     "vendorItems": {
-      "added": 562,
+      "added": 1447,
       "changed": 0,
-      "missingFromSnapshot": 0
+      "missingFromSnapshot": 562
     }
   }
 }\n
